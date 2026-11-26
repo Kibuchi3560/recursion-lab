@@ -34,16 +34,16 @@ def show(n):
 
 
 # 1.1  What does countdown(3) print, in order? Example format: [3, 2, 1, 'Go!']
-answer_1_1 = None
+answer_1_1 = [3, 2, 1, "Go!"]
 
 # 1.2  What does factorial(4) return?
-answer_1_2 = None
+answer_1_2 = 24
 
 # 1.3  What does mystery(4) return?
-answer_1_3 = None
+answer_1_3 = 10
 
 # 1.4  What does show(3) print, in order? (the print is AFTER the recursive call)
-answer_1_4 = None
+answer_1_4 = [1, 2, 3]
 
 
 if __name__ == "__main__":
