@@ -9,21 +9,34 @@ from check import run
 
 def factorial(n):
     """factorial(5) -> 120"""
-    pass
+    if 0 <= n:
+        if n == 0:
+            return 1
+    return ( n * factorial(n -1))
+    
 
 
 def sum_list(nums):
     """sum_list([1, 2, 3, 4]) -> 10"""
+    if len(nums) == 0:
+        return 0
+    return (nums.pop(0) + sum_list(nums))
     pass
 
 
 def power(base, exp):
     """power(2, 5) -> 32   (exp is a non-negative int)"""
+    if exp == 0:
+        return 1
+    return (base * power(base, exp - 1))
     pass
 
 
 def reverse_string(s):
     """reverse_string('hello') -> 'olleh'"""
+    if s == '':
+        return ''
+    return(s[-1] + reverse_string(s[:-1]))
     pass
 
 
