@@ -9,17 +9,31 @@ from check import run
 
 def count_digits(n):
     """count_digits(4829) -> 4   (n >= 0)"""
+
+    n_string =str(n)
+    if not n_string:
+        return 0
+    return(len(n_string[:1]) + count_digits(n_string[1:]) )
     pass
 
 
 def sum_digits(n):
     """sum_digits(4829) -> 23   (n >= 0)"""
+    n_string = str(n)
+    if n_string == '':
+        return 0
+    return (int(n_string[:1])+ sum_digits(n_string[1:]))
     pass
 
 
 def is_palindrome(s):
-    """is_palindrome('racecar') -> True, is_palindrome('abca') -> False"""
-    pass
+    """is_palindrome('racecar') -> True, is_palindrome('abca') -> False""" 
+    if len(s) <= 1:
+        return True
+    if not s[0] == s[-1]:
+        return False
+    return(is_palindrome(s[1:-1]))
+        
 
 
 def fib(n):
@@ -27,7 +41,14 @@ def fib(n):
     Step 1: write the plain recursive version.
     Step 2: the 'memoized' tests at the bottom will be painfully slow until you
             add memoization (functools.cache or a dict)."""
-    pass
+    if not n:
+        return 0
+    if n >= 1:
+        a = 0
+        b = 1
+        for _ in range(n):
+            a,b = b,a+b
+    return(a)
 
 
 if __name__ == "__main__":
